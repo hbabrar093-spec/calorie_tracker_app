@@ -1,0 +1,39 @@
+name: calorie_tracker_app
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.7.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  path_provider: ^2.0.15
+  sqflite: ^2.3.0
+  path: ^1.8.3
+  flutter_localizations:
+    sdk: flutter
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  build_runner: ^2.4.6
+  hive_generator: ^2.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/foods.json
+    - images/pineapple-300038_1920.png
+    - images/breakfast.jpg
+    - images/cheese.salad.jpg
+    - images/fruits-background-login.jpg
+    - images/background-info-2.jpg
+    - images/b-g-login.jpg
